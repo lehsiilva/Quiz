@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+    <main class="quiz">
+        <h1 class="quiz__title">Quiz</h1>
+        <p class="quiz__intro">Teste seus conhecimentos com o nosso quiz!</p>
+
+        <button class="quiz__start" id="start-quiz" type="button">Iniciar Quiz</button>
+        <form class="quiz__question quiz__question--hidden" id="question-1">
+            <p class="quiz__label">Pergunta 1</p>
+            <p class="quiz__prompt">Qual é a capital do Brasil?</p>
+            <form class="quiz__answers">
+                <button class="quiz__answer" type="submit">São Paulo</button>
+                <button class="quiz__answer" type="submit">Rio de Janeiro</button>
+                <button class="quiz__answer" type="submit" data-correct>Brasília</button>
+                <button class="quiz__answer" type="submit">Belo Horizonte</button>
+                <button class="quiz__answer" type="submit">Tocantins</button>
+            </form>
+        </form>
+
+        <form class="quiz__question quiz__question--hidden" id="question-2">
+            <p class="quiz__label">Pergunta 2</p>
+            <p class="quiz__prompt">Qual é o menor estado do Brasil?</p>
+            <form class="quiz__answers">
+                <button class="quiz__answer" type="submit">São Paulo</button>
+                <button class="quiz__answer" type="submit">Rio de Janeiro</button>
+                <button class="quiz__answer" type="submit">Brasília</button>
+                <button class="quiz__answer" type="submit" data-correct>Sergipe</button>
+                <button class="quiz__answer" type="submit">Tocantins</button>
+            </form>
+        </form>
+
+        <form class="quiz__question quiz__question--hidden" id="question-3">
+            <p class="quiz__label">Pergunta 3</p>
+            <p class="quiz__prompt">Qual é o maior estado do Brasil?</p>
+            <form class="quiz__answers">
+                <button class="quiz__answer" type="submit" data-correct>Amazonas</button>
+                <button class="quiz__answer" type="submit">Rio de Janeiro</button>
+                <button class="quiz__answer" type="submit">Brasília</button>
+                <button class="quiz__answer" type="submit">Belo Horizonte</button>
+                <button class="quiz__answer" type="submit">Tocantins</button>
+            </form>
+        </form>
+
+        <form class="quiz__score quiz__score--hidden">
+            <p class="quiz__score-text">Pontuação: <span class="quiz__score-value" id="score">0</span></p>
+        </form>
+
+        <button class="quiz__start quiz__start--hidden" id="finalize-quiz" type="button">Finalizar Quiz</button>
+    </main>
+        <script src="scripts/script.js"></script>
+</body>
+</html>
